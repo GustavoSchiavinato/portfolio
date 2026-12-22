@@ -2970,99 +2970,204 @@ footer p {
 ========================================== */
 
 .projects-section {
-    padding: 80px 0;
     width: 100%;
+    padding: 80px 0;
+    box-sizing: border-box;
 }
 
-/* CARD PRINCIPAL */
+/* ==========================================
+   CONTAINER PRINCIPAL
+========================================== */
 
-.project-card {
-    display: block;
+.projects-section > .container {
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   TÍTULO DA SEÇÃO
+========================================== */
+
+.projects-section .section-title {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
     width: 100%;
-    max-width: none;
+    margin: 0 0 30px;
+    padding: 0;
+
+    text-align: left;
+}
+
+.projects-section .section-title span {
+    margin: 0;
+}
+
+.projects-section .section-title h2 {
+    margin: 0;
+}
+
+/* ==========================================
+   LISTA DE PROJETOS
+========================================== */
+
+.projects-section .projects-list {
+    display: block;
+
+    width: 100%;
+    max-width: 100%;
     min-width: 0;
 
+    margin: 0;
+    padding: 0;
+}
+
+/* ==========================================
+   CARD PRINCIPAL
+========================================== */
+
+.projects-section .project-card {
+    display: block;
+
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
     height: auto;
+
     box-sizing: border-box;
 
     background: #08111f;
     border: 1px solid #263449;
     border-radius: 14px;
 
-    padding: 26px 24px;
-    margin-top: 24px;
+    padding: 28px 24px;
+    margin: 0;
 }
 
-/* TÍTULO */
+/* ==========================================
+   CATEGORIA DO PROJETO
+========================================== */
 
-.project-card h3 {
+.projects-section .project-category {
+    display: block;
+
+    color: #22d3ee;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    margin-bottom: 14px;
+}
+
+/* ==========================================
+   TÍTULO DO PROJETO
+========================================== */
+
+.projects-section .project-card h3 {
     color: #f1f5f9;
+
     font-size: 20px;
     font-weight: 700;
+
     margin: 0 0 8px;
 }
 
-/* SUBTÍTULO */
+/* ==========================================
+   SUBTÍTULO
+========================================== */
 
-.project-card h4 {
+.projects-section .project-card h4 {
     color: #22d3ee;
+
     font-size: 15px;
     font-weight: 600;
+
     margin: 0 0 16px;
 }
 
-/* DESCRIÇÃO */
+/* ==========================================
+   DESCRIÇÃO
+========================================== */
 
-.project-card p {
+.projects-section .project-card p {
     color: #94a3b8;
+
     font-size: 15px;
-    line-height: 1.6;
-    margin: 0 0 16px;
+    line-height: 1.7;
+
+    max-width: 100%;
+
+    margin: 0 0 18px;
 }
 
-/* TECNOLOGIAS */
+/* ==========================================
+   TECNOLOGIAS
+========================================== */
 
-.project-card .career-tags {
+.projects-section .project-card .career-tags {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
+
     gap: 8px;
 
-    margin-top: 16px;
+    width: 100%;
+
+    margin: 20px 0 0;
+    padding: 0;
 }
 
-.project-card .career-tags span {
+/* TAGS INDIVIDUAIS */
+
+.projects-section .project-card .career-tags span {
     display: inline-block;
+    width: auto;
 }
 
-/* LINK GITHUB */
+/* ==========================================
+   BOTÃO GITHUB
+========================================== */
 
-.project-link {
+.projects-section .project-link {
     display: inline-block;
-    margin-top: 20px;
 
-    color: #22d3ee;
+    width: auto;
+    max-width: 100%;
+
+    box-sizing: border-box;
+
+    margin-top: 28px;
+    padding: 12px 20px;
+
+    background: #22d3cf;
+    color: #08111f;
+
+    border-radius: 8px;
+
     font-size: 14px;
     font-weight: 600;
 
+    text-align: center;
+    text-decoration: none;
+
+    transition: background 0.2s ease;
+}
+
+/* EFEITO DO BOTÃO */
+
+.projects-section .project-link:hover {
+    background: #67e8f9;
+    color: #08111f;
     text-decoration: none;
 }
 
-.project-link:hover {
-    text-decoration: underline;
-}
+/* ACESSIBILIDADE */
 
-.project-link:focus-visible {
-    outline: 2px solid #22d3ee;
+.projects-section .project-link:focus-visible {
+    outline: 2px solid #67e8f9;
     outline-offset: 4px;
-}
-
-.project-category {
-    display: block;
-    color: #22d3ee;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 1px;
-    margin-bottom: 12px;
 }
