@@ -2964,3 +2964,74 @@ footer p {
     }
 
 }
+
+/* ==========================================
+   PROJETOS TÉCNICOS
+========================================== */
+
+.projects-section {
+    padding: 80px 0;
+}
+
+.project-card {
+    background: #08111f;
+    border: 1px solid #263449;
+    border-radius: 14px;
+    padding: 28px 24px;
+    margin-top: 30px;
+}
+
+.project-card h3 {
+    color: #f1f5f9;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.project-card h4 {
+    color: #22d3ee;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.project-card p {
+    color: #94a3b8;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.project-card .career-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 22px;
+    color: #22d3ee;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+.project-link:focus-visible {
+    outline: 2px solid #22d3ee;
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+    .projects-section {
+        padding: 48px 0;
+    }
+
+    .project-card {
+        padding: 22px 18px;
+    }
+}
