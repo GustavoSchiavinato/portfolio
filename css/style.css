@@ -3133,7 +3133,7 @@ footer p {
 ========================================== */
 
 .projects-section .project-link {
-    display: inline-block;
+    display: table;
 
     width: auto;
     max-width: 100%;
