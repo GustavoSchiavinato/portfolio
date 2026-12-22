@@ -3058,27 +3058,11 @@ footer p {
     outline-offset: 4px;
 }
 
-/* ==========================================
-   RESPONSIVIDADE
-========================================== */
-
-@media (max-width: 600px) {
-
-    .projects-section {
-        padding: 48px 0;
-    }
-
-    .project-card {
-        width: 100%;
-        padding: 22px 18px;
-    }
-
-    .project-card h3 {
-        font-size: 18px;
-    }
-
-    .project-card p {
-        font-size: 14px;
-    }
-
+.project-category {
+    display: block;
+    color: #22d3ee;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
 }
