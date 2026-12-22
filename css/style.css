@@ -2971,49 +2971,81 @@ footer p {
 
 .projects-section {
     padding: 80px 0;
+    width: 100%;
 }
 
+/* CARD PRINCIPAL */
+
 .project-card {
+    display: block;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+
+    height: auto;
+    box-sizing: border-box;
+
     background: #08111f;
     border: 1px solid #263449;
     border-radius: 14px;
-    padding: 28px 24px;
-    margin-top: 30px;
+
+    padding: 26px 24px;
+    margin-top: 24px;
 }
+
+/* TÍTULO */
 
 .project-card h3 {
     color: #f1f5f9;
     font-size: 20px;
     font-weight: 700;
-    margin-bottom: 8px;
+    margin: 0 0 8px;
 }
+
+/* SUBTÍTULO */
 
 .project-card h4 {
     color: #22d3ee;
     font-size: 15px;
     font-weight: 600;
-    margin-bottom: 18px;
+    margin: 0 0 16px;
 }
+
+/* DESCRIÇÃO */
 
 .project-card p {
     color: #94a3b8;
     font-size: 15px;
-    line-height: 1.7;
-    margin-bottom: 18px;
+    line-height: 1.6;
+    margin: 0 0 16px;
 }
+
+/* TECNOLOGIAS */
 
 .project-card .career-tags {
     display: flex;
+    flex-direction: row;
     flex-wrap: wrap;
+    align-items: center;
     gap: 8px;
+
+    margin-top: 16px;
 }
+
+.project-card .career-tags span {
+    display: inline-block;
+}
+
+/* LINK GITHUB */
 
 .project-link {
     display: inline-block;
-    margin-top: 22px;
+    margin-top: 20px;
+
     color: #22d3ee;
     font-size: 14px;
     font-weight: 600;
+
     text-decoration: none;
 }
 
@@ -3026,12 +3058,27 @@ footer p {
     outline-offset: 4px;
 }
 
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
 @media (max-width: 600px) {
+
     .projects-section {
         padding: 48px 0;
     }
 
     .project-card {
+        width: 100%;
         padding: 22px 18px;
     }
+
+    .project-card h3 {
+        font-size: 18px;
+    }
+
+    .project-card p {
+        font-size: 14px;
+    }
+
 }
