@@ -29,6 +29,9 @@ const translations = {
         nav_education:
            "Formação",
 
+        nav_projects:
+           "Projetos",
+       
         nav_contact:
             "Contato",
 
@@ -220,6 +223,29 @@ const translations = {
         course_java:
             "Java Completo: POO + Projetos",
 
+       projects_label:
+            "PROJETOS",
+
+        projects_title:
+            "Projetos Técnicos",
+
+        project_ia_category:
+            "PYTHON | SQL SERVER | IA",
+
+        project_ia_title:
+            "Analisador Inteligente de Chamados",
+
+        project_ia_subtitle:
+            "Projeto Pessoal | Protótipo Funcional",
+
+        project_ia_description:
+            "Desenvolvimento de protótipo funcional para análise e classificação inteligente de incidentes de TI, integrando SQL Server, dashboard interativo e Machine Learning.",
+
+        project_ia_features:
+            "Dashboard com indicadores operacionais, gráficos, filtros interativos e classificação automática de chamados utilizando Inteligência Artificial.",
+
+        project_view_github:
+            "Ver projeto no GitHub",
 
         contact_label:
             "CONTATO",
@@ -266,6 +292,9 @@ const translations = {
 
         nav_education:
             "Education",
+
+       nav_projects:
+            "Projects",
 
         nav_contact:
             "Contact",
@@ -458,6 +487,30 @@ const translations = {
         course_java:
             "Complete Java: OOP + Projects",
 
+        projects_label:
+            "PROJECTS",
+
+        projects_title:
+            "Technical Projects",
+
+        project_ia_category:
+            "PYTHON | SQL SERVER | AI",
+
+        project_ia_title:
+            "Intelligent IT Ticket Analyzer",
+
+        project_ia_subtitle:
+            "Personal Project | Functional Prototype",
+
+        project_ia_description:
+            "Development of a functional prototype for intelligent IT incident analysis and classification, integrating SQL Server, an interactive dashboard, and Machine Learning.",
+
+        project_ia_features:
+            "Interactive dashboard featuring operational indicators, charts, filters, and automated ticket classification using Artificial Intelligence.",
+
+        project_view_github:
+            "View project on GitHub",
+       
         contact_label:
             "CONTACT",
 
@@ -504,6 +557,9 @@ const translations = {
         nav_education:
             "Formación",
 
+        nav_projects:
+            "Proyectos",
+       
         nav_contact:
             "Contacto",
 
@@ -693,6 +749,30 @@ const translations = {
 
         course_java:
             "Java Completo: POO + Proyectos",
+
+        projects_label:
+            "PROYECTOS",
+
+        projects_title:
+            "Proyectos Técnicos",
+
+        project_ia_category:
+            "PYTHON | SQL SERVER | IA",
+
+        project_ia_title:
+            "Analizador Inteligente de Incidencias",
+
+        project_ia_subtitle:
+            "Proyecto Personal | Prototipo Funcional",
+
+        project_ia_description:
+            "Desarrollo de un prototipo funcional para el análisis y la clasificación inteligente de incidencias de TI, integrando SQL Server, un dashboard interactivo y Machine Learning.",
+
+        project_ia_features:
+            "Dashboard con indicadores operativos, gráficos, filtros interactivos y clasificación automática de incidencias mediante Inteligencia Artificial.",
+
+        project_view_github:
+            "Ver proyecto en GitHub",    
 
         contact_label:
             "CONTACTO",
