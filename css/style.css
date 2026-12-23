@@ -3126,8 +3126,28 @@ footer p {
 /* TAGS INDIVIDUAIS */
 
 .projects-section .project-card .career-tags span {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
     width: auto;
+    min-height: 28px;
+
+    padding: 5px 10px;
+
+    box-sizing: border-box;
+
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.2;
+
+    color: #22d3ee;
+    background: #0b1f2a;
+
+    border: 1px solid #164e63;
+    border-radius: 6px;
+
+    white-space: nowrap;
 }
 
 /* ==========================================
