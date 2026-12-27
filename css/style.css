@@ -2972,68 +2972,49 @@ footer p {
 .projects-section {
     width: 100%;
     padding: 80px 0;
-    box-sizing: border-box;
     border-top: 1px solid var(--border);
-}
-
-/* CONTAINER */
-
-.projects-section > .container {
-    box-sizing: border-box;
-}
-
-/* TÍTULO DA SEÇÃO */
-
-.projects-section .section-title {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    width: 100%;
-    margin: 0 0 30px;
-    padding: 0;
-    text-align: left;
-}
-
-.projects-section .section-title span,
-.projects-section .section-title h2 {
-    margin: 0;
 }
 
 /* LISTA DE PROJETOS */
 
 #projetos .projects-list {
-    display: flex;
-    flex-direction: column;
-    gap: 40px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 32px;
     width: 100%;
-    max-width: 100%;
-    min-width: 0;
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
 }
 
-/* CARDS DOS PROJETOS */
+/* CAIXAS DOS PROJETOS */
 
-#projetos .projects-list > .project-card {
+#projetos .project-card {
     display: flex;
     flex-direction: column;
+
     width: 100%;
     min-width: 0;
     height: auto;
-    margin: 0;
-    padding: 28px 24px;
-    box-sizing: border-box;
 
-    background: #08111f;
+    padding: 28px 24px;
+    margin: 0;
+
+    background-color: #08111f;
     border: 1px solid #263449;
     border-radius: 14px;
+
+    box-sizing: border-box;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+#projetos .project-card:hover {
+    background-color: #0e1c30;
+    border-color: #16d9d1;
+    transition: 0.2s ease;
 }
 
 /* CATEGORIA */
 
-.projects-section .project-category {
+#projetos .project-category {
     display: block;
     color: #22d3ee;
     font-size: 12px;
@@ -3044,71 +3025,35 @@ footer p {
 
 /* TÍTULO */
 
-.projects-section .project-card h3 {
+#projetos .project-card h3 {
     color: #f1f5f9;
     font-size: 20px;
     font-weight: 700;
-    margin: 0 0 8px;
-}
-
-/* SUBTÍTULO */
-
-.projects-section .project-card h4 {
-    color: #22d3ee;
-    font-size: 15px;
-    font-weight: 600;
-    margin: 0 0 16px;
+    margin-bottom: 12px;
 }
 
 /* DESCRIÇÕES */
 
-.projects-section .project-card p {
+#projetos .project-card p {
     color: #94a3b8;
     font-size: 15px;
     line-height: 1.7;
-    max-width: 100%;
-    margin: 0 0 18px;
+    margin-bottom: 18px;
 }
 
 /* TECNOLOGIAS */
 
-.projects-section .project-card .career-tags {
+#projetos .project-card .career-tags {
     display: flex;
-    flex-direction: row;
     flex-wrap: wrap;
-    align-items: center;
     gap: 8px;
-    width: 100%;
-    margin-top: 20px;
-    margin-bottom: 32px;
-    padding: 0;
-}
-
-/* TAGS */
-
-.projects-section .project-card .career-tags span {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: auto;
-    min-height: 28px;
-    padding: 5px 10px;
-    box-sizing: border-box;
-
-    font-size: 12px;
-    font-weight: 600;
-    line-height: 1.2;
-
-    color: #22d3ee;
-    background: #0b1f2a;
-    border: 1px solid #164e63;
-    border-radius: 6px;
-    white-space: nowrap;
+    margin-top: 10px;
+    margin-bottom: 24px;
 }
 
 /* BOTÃO GITHUB */
 
-.projects-section .project-card .btn {
+#projetos .project-card .btn {
     align-self: flex-start;
     margin-top: auto;
 }
@@ -3118,17 +3063,16 @@ footer p {
 @media (max-width: 768px) {
 
     #projetos .projects-list {
-        gap: 30px;
+        row-gap: 24px;
     }
 
-    #projetos .projects-list > .project-card {
+    #projetos .project-card {
         padding: 22px 18px;
     }
 
-    .projects-section .project-card h3 {
+    #projetos .project-card h3 {
         font-size: 18px;
     }
-
 }
 
 /* ==========================================
