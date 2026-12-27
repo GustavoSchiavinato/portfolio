@@ -2969,6 +2969,8 @@ footer p {
    PROJETOS TÉCNICOS
 ========================================== */
 
+/* SEÇÃO PRINCIPAL */
+
 .projects-section {
     width: 100%;
     padding: 80px 0;
@@ -2978,16 +2980,17 @@ footer p {
 
 /* LISTA DE PROJETOS */
 
-.projects-section .projects-list {
+#projetos .projects-list {
     display: flex;
     flex-direction: column;
     gap: 40px;
     width: 100%;
+    box-sizing: border-box;
 }
 
 /* CARDS DOS PROJETOS */
 
-.projects-section .project-card {
+#projetos .projects-list > .project-card {
     display: flex;
     flex-direction: column;
     width: 100%;
@@ -2996,19 +2999,38 @@ footer p {
     box-sizing: border-box;
 }
 
+/* ESPAÇAMENTO ENTRE OS CARDS */
+
+#projetos .projects-list > .project-card + .project-card {
+    margin-top: 40px !important;
+}
+
 /* TECNOLOGIAS */
 
-.projects-section .project-card .career-tags {
+#projetos .project-card .career-tags {
     margin-top: auto;
     padding-top: 20px;
 }
 
 /* BOTÃO GITHUB */
 
-.projects-section .project-card .btn {
+#projetos .project-card .btn {
     align-self: flex-start;
     margin-top: 20px;
 }
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 768px) {
+
+    #projetos .projects-list {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    #projetos .projects-list > .project-card + .
 
 /* ==========================================
    CONTAINER PRINCIPAL
