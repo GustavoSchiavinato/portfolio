@@ -247,7 +247,19 @@ const translations = {
         project_view_github:
             "Ver projeto no GitHub",
 
-        contact_label:
+        project_xml_category:
+            "PYTHON | SQL SERVER | AUTOMAÇÃO",
+
+        project_xml_title:
+            "Leitor Inteligente de XML Fiscal",
+
+        project_xml_description:
+            "Desenvolvimento de protótipo funcional para automação da leitura e análise de documentos XML fiscais, integrando SQL Server, dashboard interativo, identificação de inconsistências, classificação de risco por regras de negócio e geração de relatórios Excel.",
+
+       project_xml_features:
+           "Dashboard com indicadores, gráficos e filtros interativos, histórico de importações, análise automatizada de inconsistências e exportação de relatórios Excel.",
+       
+       contact_label:
             "CONTATO",
 
         contact_title:
@@ -511,24 +523,36 @@ const translations = {
         project_view_github:
             "View project on GitHub",
        
-        contact_label:
+        project_xml_category:
+            "PYTHON | SQL SERVER | AUTOMATION",
+
+        project_xml_title:
+            "Intelligent Fiscal XML Reader",
+
+       project_xml_description:
+            "Developed a functional prototype to automate the processing and analysis of fiscal XML documents, integrating SQL Server, an interactive dashboard, inconsistency detection, rule-based risk classification, and Excel report generation.",
+
+       project_xml_features:
+           "Interactive dashboard featuring indicators, charts, and filters, import history, automated inconsistency analysis, and Excel report export.",
+       
+       contact_label:
             "CONTACT",
 
-        contact_title:
-            "Let's talk?",
+       contact_title:
+           "Let's talk?",
 
-        contact_description:
-            "I am open to new opportunities and challenges.",
+       contact_description:
+           "I am open to new opportunities and challenges.",
 
-        contact_location:
-            "Location",
+       contact_location:
+           "Location",
 
 
-        footer_rights:
-            "All rights reserved.",
+       footer_rights:
+           "All rights reserved.",
 
-        footer_developed:
-            "Developed with dedication."
+       footer_developed:
+           "Developed with dedication."
 
     },
 
@@ -774,8 +798,20 @@ const translations = {
         project_view_github:
             "Ver proyecto en GitHub",    
 
+        project_xml_category:
+            "PYTHON | SQL SERVER | AUTOMATIZACIÓN",
+
+        project_xml_title:
+            "Lector Inteligente de XML Fiscal",
+
+        project_xml_description: 
+            "Desarrollo de un prototipo funcional para automatizar la lectura y el análisis de documentos XML fiscales, integrando SQL Server, un panel interactivo, detección de inconsistencias, clasificación de riesgos basada en reglas de negocio y generación de informes Excel.",
+
+        project_xml_features:
+            "Panel interactivo con indicadores, gráficos y filtros, historial de importaciones, análisis automatizado de inconsistencias y exportación de informes Excel.",
+       
         contact_label:
-            "CONTACTO",
+             "CONTACTO",
 
         contact_title:
             "¿Hablamos?",
