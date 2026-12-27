@@ -2978,48 +2978,36 @@ footer p {
 
 /* LISTA DE PROJETOS */
 
-.projects-list {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 32px;
+.projects-section .projects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
     width: 100%;
-    align-items: stretch;
 }
 
 /* CARDS DOS PROJETOS */
 
-.project-card {
+.projects-section .project-card {
     display: flex;
     flex-direction: column;
+    width: 100%;
     min-width: 0;
-    height: 100%;
+    height: auto;
     box-sizing: border-box;
 }
 
 /* TECNOLOGIAS */
 
-.project-card .career-tags {
+.projects-section .project-card .career-tags {
     margin-top: auto;
     padding-top: 20px;
 }
 
 /* BOTÃO GITHUB */
 
-.project-card .btn {
+.projects-section .project-card .btn {
     align-self: flex-start;
     margin-top: 20px;
-}
-
-/* ==========================================
-   PROJETOS TÉCNICOS - RESPONSIVO
-========================================== */
-
-@media (max-width: 768px) {
-
-    .projects-list {
-        grid-template-columns: 1fr;
-    }
-
 }
 
 /* ==========================================
